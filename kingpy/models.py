@@ -29,3 +29,8 @@ class Book(BaseModel):
     model_config = {
         "populate_by_name": True, 
     }
+
+class BooksResponse(BaseModel):
+    """Response wrapper for GET /api/books endpoint."""
+    
+    data: List[Book]
